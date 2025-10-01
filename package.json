@@ -1,0 +1,65 @@
+{
+  "name": "eslint-plugin-pnpm",
+  "type": "module",
+  "version": "1.1.2",
+  "description": "ESLint Plugin for pnpm",
+  "author": "Anthony Fu <anthonyfu117@hotmail.com>",
+  "contributors": [
+    {
+      "name": "三咲智子 Kevin Deng",
+      "email": "sxzz@sxzz.moe"
+    }
+  ],
+  "license": "MIT",
+  "funding": [
+    {
+      "type": "individual",
+      "url": "https://github.com/sponsors/antfu"
+    },
+    {
+      "type": "individual",
+      "url": "https://github.com/sponsors/sxzz"
+    }
+  ],
+  "homepage": "https://github.com/antfu/pnpm-workspace-utils#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antfu/pnpm-workspace-utils.git",
+    "directory": "packages/eslint-plugin-pnpm"
+  },
+  "bugs": "https://github.com/antfu/pnpm-workspace-utils/issues",
+  "keywords": [
+    "eslint-plugin",
+    "pnpm"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": "./dist/index.mjs"
+  },
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "unbuild",
+    "stub": "unbuild --stub",
+    "prepublishOnly": "nr build",
+    "start": "tsx src/index.ts"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "dependencies": {
+    "empathic": "catalog:prod",
+    "jsonc-eslint-parser": "catalog:prod",
+    "pathe": "catalog:prod",
+    "pnpm-workspace-yaml": "workspace:*",
+    "tinyglobby": "catalog:prod",
+    "yaml-eslint-parser": "catalog:prod"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "catalog:dev"
+  }
+}

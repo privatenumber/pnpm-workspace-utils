@@ -1,0 +1,2 @@
+export * from "/Users/osame/Developer/github/antfu/pnpm-workspace-utils/packages/eslint-plugin-pnpm/src/index.js";
+export { default } from "/Users/osame/Developer/github/antfu/pnpm-workspace-utils/packages/eslint-plugin-pnpm/src/index.js";
